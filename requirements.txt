@@ -1,0 +1,22 @@
+# Personalized Voice-Activated Assistant with Wake Word Detection
+# Python 3.9+ recommended
+
+# --- Audio I/O ---
+pyaudio>=0.2.13          # microphone recording (needs PortAudio installed on the OS, see README)
+soundfile>=0.12.1        # reading/writing .wav files
+
+# --- Signal processing / feature extraction ---
+numpy>=1.24
+scipy>=1.10
+librosa>=0.10.1          # MFCC, delta, delta-delta, and DTW (librosa.sequence.dtw)
+
+# --- Speech-to-Text (ASR) ---
+openai-whisper           # will also pull in torch as a dependency
+
+# --- Text-to-Speech (TTS) ---
+pyttsx3>=2.90            # offline TTS (needs espeak-ng on Linux, see README)
+
+# --- Utilities / notebook ---
+matplotlib>=3.7          # plotting waveforms / energy / DTW cost matrices
+jupyter
+ipykernel

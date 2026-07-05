@@ -1,0 +1,6 @@
+{
+    "noise_rms": 7.107809778972296e-06,
+    "vad_threshold": 1.4215619557944592e-05,
+    "multiplier": 2.0,
+    "sample_rate": 16000
+}
